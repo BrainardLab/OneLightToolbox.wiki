@@ -1,4 +1,4 @@
-1. OLReceptorIsolateMakeModulationStartsStops
-2. OLCalculateStartsStopsModulation
-3. OLMakeModulationStartsStops
-4. ModulationParamsDictionary
+1. OLModulationParamsDictionary creates a dictionary of pre-defined modulations, of various types.
+2. OLMakeModulationStartsStops
+3. OLReceptorIsolateMakeModulationStartsStops
+4. OLCalculateStartsStopsModulation
