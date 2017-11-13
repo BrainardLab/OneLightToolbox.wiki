@@ -10,11 +10,12 @@ Currently, these steps write to, and read from, dictionaries and cache-files. Th
 
 # Pre-acquisition
 5. Correct the direction
-6. Create settings (i.e. apply gamma-function)
-7. Create starts-stops 
+6. Combine the background, direction and temporal profile into a modulation
+7. Create settings (i.e. apply gamma-function)
+8. Create starts-stops 
 
 # During acquisition
-8. Apply starts-stops
+9. Apply starts-stops
 
 # Post-acquisition
-9. Validate corrected direction
+10. Validate corrected direction
