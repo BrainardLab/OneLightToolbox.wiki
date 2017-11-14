@@ -20,7 +20,7 @@ Generally, how we generate and present stimuli using the OneLights is as follows
 10. Validate corrected direction
 
 # Code-flow (call stack)
-In practice, the flow in the codebase (i.e., the call stack) is outlined below. For each function call, parenthetical reference indicates which preceding function/script made the call, or, "(man)" for manual call.
+In practice, the flow (i.e., the call stack) in the OLApproach_XXXX and OLApproachSupport codebase is outlined below. For each function call, parenthetical reference indicates which preceding function/script made the call, or, "(man)" for manual call.
 
 ## Pre-session
 1. `tbUseProject('OLApproach_XXXX')` (man) uses ToolboxToolbox to resolve dependencies on other toolboxes, and execute the local hook to define approach and machine specific preferences (e.g., directory structures).
