@@ -36,7 +36,7 @@ In practice, the flow (i.e., the call stack) in the OLApproach_XXXX and OLApproa
    1. `OLDirectionNominalDictionaryValidate` (4a.)
    1. `OLReceptorIsolateMakeDirectionNominalPrimaries` (4.) 
 
-Currently, these steps reference (2), read from (3, 4), and write to, dictionaries and cache-files. These serve to standardize parameters, to precompute things that don't have to be computed day-of, and to document how the underlying architecture work. Work is in progress to separate the underlying functional architecture generating backgrounds and directions, from the dictionary and caching systems.
+Currently, these steps reference (2), create (3a-c; 4a-c), read from (3d; 4d) and write to (3d; 4d), dictionaries and cache-files. These serve to standardize parameters, to precompute things that don't have to be computed day-of, and to document how the underlying architecture work. Work is in progress to separate the underlying functional architecture generating backgrounds and directions, from the dictionary and caching systems.
 
 ## Pre-acquisition
 
