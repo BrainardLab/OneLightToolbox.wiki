@@ -38,17 +38,23 @@ In practice, the flow (i.e., the call stack) in the OLApproach_XXXX and OLApproa
 
 Currently, these steps reference (2), create (3a-c; 4a-c), read from (3d; 4d) and write to (3d; 4d), dictionaries and cache-files. These serve to standardize parameters, to precompute things that don't have to be computed day-of, and to document how the underlying architecture work. Work is in progress to separate the underlying functional architecture generating backgrounds and directions, from the dictionary and caching systems.
 
-The remainder of the call stack is initiated by a protocol script, with a name usually starting with `RunXXX`. This protocol script is manually called by the experimenter at the start of a session, and controls any number of acquisitions.
+## During session
+5. `RunXXX` (man). The remainder of the call stack is initiated by a protocol script, with a name usually starting with . This protocol script is manually called by the experimenter at the start of a session, and controls any number of acquisitions.
+
 ## Pre-acquisition
-5. Retrieve nominal directions and nominal backgrounds specified in the protocol params
-6. `OLMakeDirectionCorrectedPrimaries` corrects the primaries day-of, by measuring the spectra the nominal primaries produce, and searching over primary space to get closer to the desired spectra.
-7. `OLMakeModulationStartsStops`
-8. `OLValidateDirectionCorrectedPrimaries`
-9. `OLAnalyzeDirectionCorrectedPrimaries`
+* Retrieve nominal directions and nominal backgrounds specified in the protocol params
+7. `OLMakeDirectionCorrectedPrimaries` (5.) corrects the primaries day-of, by measuring the spectra the nominal primaries produce, and searching over primary space to get closer to the desired spectra.
+8. `OLMakeModulationStartsStops` (7.)
+  8. `OLReceptorIsolateMakeModulationStartsStops` (8.)
+  8. `OLCalculateStartsStopsModulation` (8a.)
+  8. `OLPrimaryToSettings` (8b.)
+  8. `OLSettingsToStartsStops` (8c.)
+9. `OLValidateDirectionCorrectedPrimaries`
+10. `OLAnalyzeDirectionCorrectedPrimaries`
 
 ## During acquisition
-10. `ApproachEngine`
+12. `ApproachEngine`
 
 ## Post-acquisition
-11. `OLValidateDirectionCorrectedPrimaries`
-12. `OLAnalyzeDirectionCorrectedPrimaries`
+12. `OLValidateDirectionCorrectedPrimaries`
+13. `OLAnalyzeDirectionCorrectedPrimaries`
