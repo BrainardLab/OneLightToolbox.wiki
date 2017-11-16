@@ -42,7 +42,8 @@ Currently, these steps reference (2), create (3a-c; 4a-c), read from (3d; 4d) an
 5. `RunXXX` (man). The remainder of the call stack is initiated by a protocol script, with a name usually starting with . This protocol script is manually called by the experimenter at the start of a session, and controls any number of acquisitions.
 
 ## Pre-acquisition
-* Retrieve nominal directions and nominal backgrounds referenced by name in the protocol params
+Retrieve nominal directions and nominal backgrounds referenced by name in the protocol params
+
 7. `OLMakeDirectionCorrectedPrimaries` (5.) corrects the primaries day-of, by measuring the spectra the nominal primaries produce, and searching over primary space to get closer to the desired spectra.
 8. `OLMakeModulationStartsStops` (7.)
    8. `OLReceptorIsolateMakeModulationStartsStops` (8.)
