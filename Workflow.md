@@ -45,10 +45,10 @@ Currently, these steps reference (2), create (3a-c; 4a-c), read from (3d; 4d) an
 * Retrieve nominal directions and nominal backgrounds referenced by name in the protocol params
 7. `OLMakeDirectionCorrectedPrimaries` (5.) corrects the primaries day-of, by measuring the spectra the nominal primaries produce, and searching over primary space to get closer to the desired spectra.
 8. `OLMakeModulationStartsStops` (7.)
-  8. `OLReceptorIsolateMakeModulationStartsStops` (8.)
-  8. `OLCalculateStartsStopsModulation` (8a.)
-  8. `OLPrimaryToSettings` (8b.)
-  8. `OLSettingsToStartsStops` (8c.)
+   8. `OLReceptorIsolateMakeModulationStartsStops` (8.)
+   8. `OLCalculateStartsStopsModulation` (8a.)
+   8. `OLPrimaryToSettings` (8b.)
+   8. `OLSettingsToStartsStops` (8c.)
 9. `OLValidateDirectionCorrectedPrimaries` (5.)
 10. `OLAnalyzeDirectionCorrectedPrimaries` (5.)
 
