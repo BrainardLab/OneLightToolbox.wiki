@@ -46,10 +46,10 @@ Retrieve nominal directions and nominal backgrounds referenced by name in the pr
 
 7. `OLMakeDirectionCorrectedPrimaries` (5.) corrects the primaries day-of, by measuring the spectra the nominal primaries produce, and searching over primary space to get closer to the desired spectra.
 8. `OLMakeModulationStartsStops` (7.)
-   8. `OLReceptorIsolateMakeModulationStartsStops` (8.)
-   8. `OLCalculateStartsStopsModulation` (8a.)
-   8. `OLPrimaryToSettings` (8b.)
-   8. `OLSettingsToStartsStops` (8c.)
+   1. `OLReceptorIsolateMakeModulationStartsStops` (8.)
+   1. `OLCalculateStartsStopsModulation` (8a.)
+   1. `OLPrimaryToSettings` (8b.)
+   1. `OLSettingsToStartsStops` (8c.)
 9. `OLValidateDirectionCorrectedPrimaries` (5.)
 10. `OLAnalyzeDirectionCorrectedPrimaries` (5.)
 
