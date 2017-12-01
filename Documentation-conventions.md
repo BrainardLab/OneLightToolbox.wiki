@@ -1,0 +1,1 @@
+To provide a unified documentation in both content and style, the OneLightToolbox uses the same [documentation conventions as the ISETBIO project](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting)
