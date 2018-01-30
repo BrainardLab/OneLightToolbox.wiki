@@ -16,4 +16,4 @@ Deals in:
 Define types of backgrounds, directions, waveforms, and some parameters for them for convenience.
 
 # 3. Caching:
-Store things in files for convenience.
+Store things in files for convenience. Filenaming, directory structure is Approach / Protocol specific.
