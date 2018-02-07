@@ -31,7 +31,6 @@ The first layer of abstraction "thinks" in the following concepts:
 *These concepts are device and calibration specific.*
 
 # 3. Parameterization
-=======================================
 While directions, backgrounds and temporal waveforms can be used regardless of how they are generated, we often generate them from parameters. An additional layer of abstraction provides functions for generating directions, backgrounds, and temporal waveforms from parameters.
 
 ## 3.1. Concepts
