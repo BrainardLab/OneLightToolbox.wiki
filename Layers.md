@@ -12,7 +12,7 @@ The `OLLibrary` "thinks" in the following concepts:
 - `calibrations`: struct defining how to convert between primary values, settings, and starts/stops.
 *These concepts are device and calibration specific.*
 
-#2. Directions, backgrounds, modulations
+# 2. Directions, backgrounds, modulations
 A first layer of abstraction over the core library encapsulates our most common use of the OneLights. 
 
 ## 2.1. Concepts
